@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<setup:User
+    xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:setup="http://www.eclipse.org/oomph/setup/1.0"
+    name="Ankita">
+  <setupTask
+      xsi:type="setup:CompoundTask"
+      name="User Preferences">
+    <annotation
+        source="http://www.eclipse.org/oomph/setup/UserPreferences">
+      <detail
+          key="/instance/org.eclipse.ui.workbench/resourcetypes">
+        <value>record</value>
+      </detail>
+      <detail
+          key="/instance/userDefined/userDefined">
+        <value>record</value>
+      </detail>
+      <detail
+          key="/instance/userCreated1778922005362/baseTypeId">
+        <value>record</value>
+      </detail>
+      <detail
+          key="/instance/org.eclipse.core.runtime/content-types/userCreated1778922005362/file-names">
+        <value>record</value>
+      </detail>
+      <detail
+          key="/instance/userCreated1778922005362/name">
+        <value>record</value>
+      </detail>
+    </annotation>
+    <setupTask
+        xsi:type="setup:CompoundTask"
+        name="org.eclipse.core.runtime">
+      <setupTask
+          xsi:type="setup:PreferenceTask"
+          key="/instance/org.eclipse.core.runtime/content-types/userCreated1778922005362/file-names"
+          value=".feature"/>
+    </setupTask>
+    <setupTask
+        xsi:type="setup:CompoundTask"
+        name="org.eclipse.ui.workbench">
+      <setupTask
+          xsi:type="setup:PreferenceTask"
+          key="/instance/org.eclipse.ui.workbench/resourcetypes"
+          value="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?>&#xD;&#xA;&lt;editors version=&quot;3.1&quot;>&#xD;&#xA;&lt;info extension=&quot;jardesc&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.JARDescEditor&quot;/>&#xD;&#xA;&lt;defaultEditor id=&quot;org.eclipse.jdt.ui.JARDescEditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;html&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.ui.browser.editorSupport&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;java&quot; name=&quot;module-info&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.ModuleInfoEditor&quot;/>&#xD;&#xA;&lt;defaultEditor id=&quot;org.eclipse.jdt.ui.ModuleInfoEditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;gradle&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.buildship.ui.gradlebuildscripteditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;pom&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.m2e.editor.MavenPomEditor&quot;/>&#xD;&#xA;&lt;defaultEditor id=&quot;org.eclipse.m2e.editor.MavenPomEditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;xml&quot; name=&quot;pom&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.m2e.editor.MavenPomEditor&quot;/>&#xD;&#xA;&lt;defaultEditor id=&quot;org.eclipse.m2e.editor.MavenPomEditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;shtml&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.ui.browser.editorSupport&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;setup&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.oomph.setup.presentation.SetupEditorID&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;workingsets&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.oomph.workingsets.presentation.WorkingSetsEditorID&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;class&quot; name=&quot;module-info&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.ModuleInfoClassFileEditor&quot;/>&#xD;&#xA;&lt;defaultEditor id=&quot;org.eclipse.jdt.ui.ModuleInfoClassFileEditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;class without source&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.ClassFileEditorNoSource&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;class without source&quot; name=&quot;module-info&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.ui.ModuleInfoClassFileEditorNoSource&quot;/>&#xD;&#xA;&lt;defaultEditor id=&quot;org.eclipse.jdt.ui.ModuleInfoClassFileEditorNoSource&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;htm&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.ui.browser.editorSupport&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;jpage&quot; name=&quot;*&quot;>&#xD;&#xA;&lt;editor id=&quot;org.eclipse.jdt.debug.ui.SnippetEditor&quot;/>&#xD;&#xA;&lt;/info>&#xA;&lt;info extension=&quot;feature&quot; name=&quot;*&quot;/>&#xD;&#xA;&lt;/editors>"/>
+    </setupTask>
+    <setupTask
+        xsi:type="setup:CompoundTask"
+        name="userCreated1778922005362">
+      <setupTask
+          xsi:type="setup:PreferenceTask"
+          key="/instance/userCreated1778922005362/baseTypeId"
+          value="org.eclipse.core.runtime.text"/>
+      <setupTask
+          xsi:type="setup:PreferenceTask"
+          key="/instance/userCreated1778922005362/name"
+          value=" Cucumber Feature"/>
+    </setupTask>
+    <setupTask
+        xsi:type="setup:CompoundTask"
+        name="userDefined">
+      <setupTask
+          xsi:type="setup:PreferenceTask"
+          key="/instance/userDefined/userDefined"
+          value=""/>
+    </setupTask>
+  </setupTask>
+</setup:User>
